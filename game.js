@@ -33,7 +33,7 @@ function draw(){
  // clouds
  ctx.fillStyle='#ffffffb8';for(let i=0;i<4;i++){let x=((i*270-cam*.15)%(W+100)+W+100)%(W+100);circle(x,75+i%2*38,20,'#ffffffb8');circle(x+22,76+i%2*38,25,'#ffffffb8');circle(x+47,78+i%2*38,18,'#ffffffb8');}
 }
-let characterImg=new Image(),characterReady=false;characterImg.onload=()=>characterReady=true;characterImg.src='/static/assets/character.png';
+let characterImg=new Image(),characterReady=false;characterImg.onload=()=>characterReady=true;characterImg.src='/character.png';
 function step(){
  if(started&&!dead){
   frame++;if(gas&&fuel>0){bike.vx+=.13;fuel-=.025}if(brake)bike.vx-=.16;
