@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#83d8ff">
+  <title>My Hill Climb Game</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="game-wrap">
+    <header><div><h1>MY HILL CLIMB</h1><p>Ride • Balance • Collect</p></div><button id="restart" aria-label="Restart">↻</button></header>
+    <section class="hud">
+      <span>🏁 <b id="distance">0</b> m</span>
+      <span>🪙 <b id="coins">0</b></span>
+      <span>⛽ <b id="fuel">100</b>%</span>
+    </section>
+    <canvas id="game" width="960" height="540" aria-label="Hill climb motorcycle game"></canvas>
+    <div class="message" id="message">TAP GAS TO START!</div>
+    <section class="controls">
+      <button id="brake" class="control brake">BRAKE ◀</button>
+      <button id="gas" class="control gas">GAS ▶</button>
+    </section>
+    <footer>Tip: Use GAS to climb and BRAKE to slow down. Keep the bike balanced!</footer>
+  </main>
+  <script src="/static/game.js"></script>
+</body>
+</html>

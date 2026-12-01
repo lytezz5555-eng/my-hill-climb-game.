@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: my-hill-climb-game
+    runtime: python
+    buildCommand: "echo 'No build needed'"
+    startCommand: "python3 -m http.server $PORT"
+    plan: free

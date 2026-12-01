@@ -1,0 +1,6 @@
+{
+  "name": "my-hill-climb-game",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "python3 -m http.server $PORT" }
+}
